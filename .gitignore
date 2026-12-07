@@ -1,0 +1,5 @@
+*.csv
+!data/sample_labelled_reviews.csv
+*.db
+*.pkl
+__pycache__/
