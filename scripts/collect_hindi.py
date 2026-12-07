@@ -3,6 +3,7 @@ import time, pandas as pd
 from google_play_scraper import reviews, Sort
 APPS = {'Blinkit':'com.grofers.customerapp','Zepto':'com.zeptoconsumerapp','Instamart':'in.swiggy.android.instamart'}
 MAX_SECONDS = 170  # time cap per app
+MAX_SECONDS = 170  # time cap per app
 START = pd.Timestamp('2026-09-17'); out = []
 for name, aid in APPS.items():
     got, tok, t0 = [], None, time.time()

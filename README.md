@@ -37,7 +37,7 @@ Built in Power BI (`dashboard/QComm_Analytics_Dashboard.pbix`).
 | 3. Store | Normalised 4-table schema (apps, reviews, themes, review_themes) with keys and indexes; utf8mb4 for emojis and Indian scripts | MySQL |
 | 4. Label | 500-review random sample labelled into 11 themes and sentiment as an answer key | Labelled sample |
 | 5. Tag | Keyword rules in English and Hinglish, tuned in 2 rounds on unmatched reviews; scored on a held-out set | Python, regex |
-| 6. Analyse | Theme share per app (CTEs, joins), monthly change (LAG window function), two-proportion z-tests | SQL, Python |
+| 6. Analyse | Theme share per app (joins, GROUP BY, subqueries, a view), monthly change (LAG window function), two-proportion z-tests | SQL, Python |
 | 7. Visualise | 3-page dashboard: executive overview, language view, customer quotes; data model of review and theme tables with DAX measures | Power BI |
 | 8. Recommend | Product memo: prioritised fixes for Zepto with success metrics and a proposed A/B test | Writing |
 
@@ -61,7 +61,7 @@ Overall precision 0.75, recall 0.77, **F1 0.76**. Best: product quality, custome
 | `scripts/clean.py` | Cleaning and the common date window |
 | `sql/schema_mysql.sql` | Database schema |
 | `scripts/tagger.py`, `scripts/evaluate.py` | Keyword tagger and accuracy scoring |
-| `sql/monthly_trends.sql` | Monthly change with a window function |
+| `sql/monthly_trends.sql` | Monthly change: a complaints view, subqueries and the LAG window function |
 | `dashboard/QComm_Analytics_Dashboard.pbix` | Power BI dashboard: executive overview, language view, customer voice (open in Power BI Desktop) |
 | `docs/zepto_product_memo.md` | Product memo: what Zepto should fix first |
 | `data/sample_labelled_reviews.csv` | 50 sample reviews with their labels (no usernames) |

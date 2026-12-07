@@ -4,6 +4,7 @@ from google_play_scraper import reviews, Sort
 APPS = {'Blinkit':'com.grofers.customerapp','Zepto':'com.zeptoconsumerapp','Instamart':'in.swiggy.android.instamart'}
 LANGS = ['ta','te','bn','mr','kn','ml','gu','pa','or']; START = pd.Timestamp('2026-09-17'); out = []
 MAX_SECONDS = 25  # time cap per app per language
+MAX_SECONDS = 25  # time cap per app per language
 for lang in LANGS:
     for name, aid in APPS.items():
         got, tok, t0 = [], None, time.time()
